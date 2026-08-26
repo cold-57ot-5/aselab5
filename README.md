@@ -1,4 +1,4 @@
-Heyo!
+Heyo! - develop feature y'all!! >v<
 
 This repo exists for ASE course, for its 5th lab/task.
 
